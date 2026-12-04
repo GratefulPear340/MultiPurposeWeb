@@ -222,7 +222,7 @@
             <div class="world-clocks" id="worldClocks"></div>
 
     </div>
-    <div class="weather-card" onclick="changeCity()" title="Click to change city">
+    <div class="weather-card" onclick="changeCity()" title="Click to change city (broken)💀💀">
       <div class="weather-temp" id="wTemp">--°C</div>
       <div class="weather-city" id="wCity">Kuala Lumpur</div>
     </div>
@@ -259,7 +259,7 @@
     <h3>Quick-Copy Vault <span id="toast" style="color:#4ade80;"></span></h3>
     <div class="vault-form">
       <input type="text" id="clipLabel" placeholder="Label (e.g. Discord)">
-      <input type="text" id="clipText" placeholder="Text to copy...">
+      <input type="text" id="clipText" placeholder="Text to copy🤓🤓">
       <button onclick="addClip()">+</button>
     </div>
     <div class="vault-list" id="vaultList"></div>
@@ -272,8 +272,10 @@
       <div class="pomo-btns">
         <button onclick="startPomo()">Start</button>
         <button class="alt" onclick="pausePomo()">Pause</button>
-        <button class="alt" onclick="resetPomo(25)">25m</button>
+        <button class="alt" onclick="resetPomo(1)">1m</button>
         <button class="alt" onclick="resetPomo(5)">5m</button>
+        <button class="alt" onclick="resetPomo(10)">10m</button>
+        <button class="alt" onclick="resetPomo(20)">20m</button>
       </div>
     </div>
   </div>
@@ -431,7 +433,7 @@
       document.getElementById('pomoStatus').textContent = "Running";
       pomoId = setInterval(() => {
         if (pomoSec > 0) { pomoSec--; drawPomo(); }
-        else { pausePomo(); document.getElementById('pomoStatus').textContent = "Done!"; alert("Time's up!"); }
+        else { pausePomo(); document.getElementById('pomoStatus').textContent = "Done😂😂"; alert("Time's up💀💀💀💀"); }
       }, 1000);
     }
     function pausePomo() { clearInterval(pomoId); pomoId = null; document.getElementById('pomoStatus').textContent = "Paused"; }
@@ -587,7 +589,7 @@
       localStorage.removeItem('ccSavedBg');
     }
     function setBgUrl() {
-      const url = prompt("Paste direct image link:");
+      const url = prompt("Paste image link:");
       if (!url) return;
       document.body.style.backgroundImage = "url('" + url + "')";
       document.body.style.backgroundSize = "cover";
